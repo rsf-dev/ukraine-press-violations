@@ -168,14 +168,14 @@ export const UI_STRINGS = {
       },
       step3: {
         title: "Navigation menu",
-        body: "The burger menu gathers language, tutorial, case list, statistics and timeline controls. The active button turns red when its panel is open.",
+        body: "The burger menu gathers language, tutorial, list of cases, statistics and timeline controls. The active button turns red when its panel is open.",
         subtitle: "Close the panel",
         body2: "Click the menu button again to close it.",
         nextLabel: "Next"
       },
       step4: {
-        title: "Case list",
-        body: "The case list lets you browse documented events.",
+        title: "List of cases",
+        body: "The list of cases lets you browse documented events.",
         subtitle: "From the list",
         body2: "Click a case to center the map on its location. The \"Close\" button closes the panel.",
         nextLabel: "Next"
@@ -205,7 +205,7 @@ export const UI_STRINGS = {
     },
     ui: {
       selectOblast: "Click on an oblast or city below",
-      eventPanelTitle: "Case list",
+      eventPanelTitle: "List of cases",
       closeButton: "Close",
       clearFilters: "Clear filters",
       supplementFilters: "Additional filters",
@@ -226,7 +226,7 @@ export const UI_STRINGS = {
       tutoButton: "Tutorial",
       tutorialLangButton: "Voir en Français",
       menuLanguage: "Language",
-      menuEvents: "Case list",
+      menuEvents: "List of cases",
       menuRegions: "Choropleth map",
       menuStats: "Statistics",
       menuTimeline: "Timeline",
